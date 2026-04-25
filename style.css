@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Gilroy", sans-serif;
+}
+.container{
+    max-width: 100%;
+    width: 90%;
+    margin: 0 auto;
+}
+.header-img{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 153px;
+    margin-left: 20px;
+}
+.body-img{
+    background-image: url(./8f5e234d9fb9576b43c12b4e361f3da081bdc2c9.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height:120vh;
+}
+.header-wrapper{
+    display: flex;
+    flex-direction: row;
+
+  }
+.ol-list{
+    display: flex;
+    gap:50px ;
+    align-items: center;
+    padding: 20px;
+}
+.li-list{
+  font-family: Gilroy;
+font-weight: 500;
+font-style: Medium;
+font-size: 14px;
+line-height: 140%;
+letter-spacing: 0%;
+color: #5c5858;
+}
+.header-logo{
+background-color: transparent;
+border: none;
+padding: 10px;
+}
+.main-wrapper{
+    display: flex;
+    flex-direction: column;
+    width: 636px;
+}
+.main-klub{
+font-family: Gilroy;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+line-height: 140%;
+letter-spacing: 0%;
+color: #5c5858;
+margin-top: 180px;
+
+}
+.main-btn{
+    margin-top: 30px;
+  }
+.mwin{
+    color: #5c5858;
+}
+.main-list{
+    width: 315px;
+    background-color: #8D86C9;
+}
+.box-list{
+    width: 315px;
+    height: 130px;
+    background-color: #8D86C9;
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    }
+.mainbox{
+    display: flex;
+    gap: 12px;
+    margin: 40px;
+    flex-direction: row;
+    padding: 10px;
+}
+.main-xizmat{
+    font-family: Gilroy;
+font-weight: 600;
+font-style: SemiBold;
+color: #fff;
+line-height: 140%;
+letter-spacing: 0%;
+margin-left: 35px;
+margin-top: 35px;
+}
+.main-arenda{
+    font-family: Gilroy;
+font-weight: 700;
+font-style: Bold;
+font-size: 24px;
+color: #fff;
+line-height: 140%;
+letter-spacing: 0%;
+margin-left: 35px;
+margin-top: 5px;
+}
+.section{
+width: 1296px;
+height: 500;
+color: black;
+opacity: 1;
+top: 1150px;
+left: 312px;
+border-width: 1px;
+display: flex;
+flex-direction: row;
+/* flex-wrap: wrap; */
+gap: 24px;
+}
+.section-brg{
+    background-image:  url(./Rectangle\ 39.png);
+    height: 500px;
+    background-repeat: no-repeat;
+    margin-left: 80px;
+    margin-top: 150px;
+}
+.section-cort{
+    width: 300px;
+    color: #fff;
+    font-family: Gilroy;
+font-weight: 700;
+font-style: Bold;
+font-size: 27px;
+line-height: 140%;
+letter-spacing: 0%;
+
+
+}
+h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 280px;
+}
+section{
+    display: flex;
+   flex-direction: row; 
+}
+.section-img{
+    background-image: url(./Rectangle\ 41.png);
+    height: 500px;
+    background-repeat: no-repeat;
+    margin-left: 80px;
+    margin-top: 150px;
+}
+.section-background{
+    background-image: url(./Rectangle\ 43.png);
+    height: 500px;
+    background-repeat: no-repeat;
+    margin-left: 80px;
+    margin-top: 150px;
+}
+.seksiya-wrapper{
+    display: flex;
+    align-items: center;
+    gap: 861px;
+}
+.arcu-elit{
+  width: 220px;
+  color:#333333;
+  margin: 10px ;
+
+}
+.div-wrapper{
+    margin-top: 100px;
+    flex-direction: column;
+  }
+  h4{
+    padding: 10px;
+  }
+ 
+   .div-contain{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 54px;
+   }
+
+   .left-button{
+    width: 526px;
+    background-color: #8D86C9;
+    border: none;
+    text-align: start;
+    padding: 5px;
+   }
+.left-sezon{
+    font-family: Gilroy;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 21px;
+color: #fff;
+line-height: 140%;
+letter-spacing: 0%;
+
+}
+.left-narx{
+    margin-bottom: 75px;
+font-family: Gilroy;
+font-weight: 700;
+font-style: Bold;
+font-size: 36px;
+color: #333333;
+line-height: 140%;
+letter-spacing: 0%;
+}
+.left-aboniment{
+    margin-top : 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.aboniment{
+    display: flex;
+    /* align-items:center;
+    justify-content: center; */
+    flex-direction: row;
+
+}
+
+.right-aboniment{
+margin-top: 150px;
+margin-left: 134px;
+}
+.footer{
+    margin-top: 150px;
+
+   margin-right:-100px;
+}
